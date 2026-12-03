@@ -333,12 +333,17 @@ class AiCommerceDependencyProvider extends AbstractBundleDependencyProvider
         return $container;
     }
 
+    /**
+     * @api
+     */
     protected function getKnowledgeStorePlugin(): KnowledgeStorePluginInterface
     {
         return new BedrockKnowledgeBaseKnowledgeStorePlugin();
     }
 
     /**
+     * @api
+     *
      * @return list<\SprykerFeature\Zed\AiCommerce\Dependency\KnowledgeDocument\KnowledgeDocumentSourcePluginInterface>
      */
     protected function getKnowledgeDocumentSourcePlugins(): array
@@ -347,6 +352,8 @@ class AiCommerceDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\SprykerFeature\Zed\AiCommerce\Dependency\BackofficeAssistant\BackofficeAssistantAgentPluginInterface>
      */
     protected function getBackofficeAssistantAgentPlugins(): array
@@ -355,6 +362,8 @@ class AiCommerceDependencyProvider extends AbstractBundleDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\Spryker\Zed\ContentGuiExtension\Dependency\Plugin\ContentGuiEditorPluginInterface>
      */
     protected function getContentGuiEditorPlugins(): array

@@ -199,6 +199,8 @@ class AiCommerceDependencyProvider extends AbstractDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return list<\Spryker\Client\SearchExtension\Dependency\Plugin\SearchConfigExpanderPluginInterface>
      */
     protected function getSearchConfigExpanderPlugins(): array
@@ -468,6 +470,8 @@ class AiCommerceDependencyProvider extends AbstractDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\SprykerFeature\Client\AiCommerce\Dependency\StorefrontAssistant\StorefrontAssistantProductCollectionExpanderPluginInterface>
      */
     protected function getStorefrontAssistantProductCollectionExpanderPlugins(): array
@@ -485,6 +489,8 @@ class AiCommerceDependencyProvider extends AbstractDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return array<\SprykerFeature\Client\AiCommerce\Dependency\StorefrontAssistant\StorefrontAssistantAgentPluginInterface>
      */
     protected function getStorefrontAssistantAgentPlugins(): array
@@ -547,6 +553,8 @@ class AiCommerceDependencyProvider extends AbstractDependencyProvider
     }
 
     /**
+     * @api
+     *
      * @return list<\SprykerFeature\Client\AiCommerce\Dependency\KnowledgeDocument\KnowledgeDocumentScopeResolverPluginInterface>
      */
     protected function getKnowledgeDocumentScopeResolverPlugins(): array
@@ -554,6 +562,9 @@ class AiCommerceDependencyProvider extends AbstractDependencyProvider
         return [];
     }
 
+    /**
+     * @api
+     */
     protected function getKnowledgeSearchPlugin(): KnowledgeSearchPluginInterface
     {
         return new BedrockKnowledgeBaseKnowledgeSearchPlugin();
