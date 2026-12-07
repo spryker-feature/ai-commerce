@@ -67,11 +67,14 @@ export class DomPurifyChatSanitizer implements ChatSanitizer {
     private readonly purifier = createPurifier();
 
     sanitize(html: string): DocumentFragment {
-        return this.purifier.sanitize(html, {
+        const fragment = this.purifier.sanitize(html, {
             ALLOWED_TAGS: ALLOWED_TAGS,
             ALLOWED_ATTR: [...ALLOWED_ATTRIBUTES, TARGET_ATTRIBUTE],
             ALLOW_DATA_ATTR: false,
             RETURN_DOM_FRAGMENT: true,
         });
+
+        // DOMPurify 3.5 types the result as nullable; an empty fragment is the safe fallback.
+        return fragment ?? document.createDocumentFragment();
     }
 }

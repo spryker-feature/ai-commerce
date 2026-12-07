@@ -2,7 +2,7 @@
     "private": true,
     "name": "spryker-feature-ai-commerce",
     "dependencies": {
-        "dompurify": "~3.4.15",
+        "dompurify": "~3.5.1",
         "eventsource-parser": "~3.1.1",
         "marked": "~18.1.1"
     }
