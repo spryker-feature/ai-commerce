@@ -232,8 +232,9 @@ use SprykerFeature\Shared\AiCommerce\Stream\ToolCallIdResolverInterface;
 /**
  * @method \SprykerFeature\Client\AiCommerce\AiCommerceConfig getConfig()
  *
- * @SuppressWarnings(PHPMD.ExcessiveClassComplexity)
- * @SuppressWarnings(PHPMD.TooManyMethods)
+ * @SuppressWarnings("PHPMD.ExcessiveClassComplexity")
+ * @SuppressWarnings("PHPMD.TooManyMethods")
+ * @SuppressWarnings("PHPMD.ExcessiveClassLength")
  */
 class AiCommerceFactory extends AbstractFactory
 {
