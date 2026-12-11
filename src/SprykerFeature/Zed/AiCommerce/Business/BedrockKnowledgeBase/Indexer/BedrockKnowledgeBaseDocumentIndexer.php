@@ -25,7 +25,7 @@ use SprykerFeature\Zed\AiCommerce\Business\BedrockKnowledgeBase\Mapper\BedrockKn
 use SprykerFeature\Zed\AiCommerce\Business\BedrockKnowledgeBase\Reader\BedrockKnowledgeBaseReferenceReaderInterface;
 
 /**
- * @SuppressWarnings(PHPMD.ExcessiveClassComplexity)
+ * @SuppressWarnings("PHPMD.ExcessiveClassComplexity")
  */
 class BedrockKnowledgeBaseDocumentIndexer implements BedrockKnowledgeBaseDocumentIndexerInterface
 {

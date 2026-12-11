@@ -10,7 +10,7 @@ declare(strict_types=1);
 namespace SprykerFeature\Client\AiCommerce\StorefrontAssistant\Search;
 
 /**
- * @SuppressWarnings(PHPMD.ExcessiveClassComplexity)
+ * @SuppressWarnings("PHPMD.ExcessiveClassComplexity")
  */
 class CatalogSearchArgumentResolver implements CatalogSearchArgumentResolverInterface
 {

@@ -134,7 +134,7 @@ use Symfony\Contracts\HttpClient\HttpClientInterface;
  * @method \SprykerFeature\Zed\AiCommerce\Persistence\AiCommerceEntityManagerInterface getEntityManager()
  * @method \SprykerFeature\Zed\AiCommerce\Persistence\AiCommerceRepositoryInterface getRepository()
  *
- * @SuppressWarnings(PHPMD.ExcessiveClassComplexity)
+ * @SuppressWarnings("PHPMD.ExcessiveClassComplexity")
  */
 class AiCommerceBusinessFactory extends AbstractBusinessFactory
 {

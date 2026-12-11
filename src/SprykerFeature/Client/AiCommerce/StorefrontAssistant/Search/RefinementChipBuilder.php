@@ -15,7 +15,7 @@ use Spryker\Client\Store\StoreClientInterface;
 use SprykerFeature\Client\AiCommerce\StorefrontAssistant\Price\StorefrontAssistantPriceFormatterInterface;
 
 /**
- * @SuppressWarnings(PHPMD.ExcessiveClassComplexity)
+ * @SuppressWarnings("PHPMD.ExcessiveClassComplexity")
  */
 class RefinementChipBuilder implements RefinementChipBuilderInterface
 {

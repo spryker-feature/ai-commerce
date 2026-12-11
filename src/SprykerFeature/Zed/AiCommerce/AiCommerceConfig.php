@@ -16,7 +16,7 @@ use SprykerFeature\Shared\AiCommerce\AiCommerceConstants;
 /**
  * @method \SprykerFeature\Shared\AiCommerce\AiCommerceConfig getSharedConfig()
  *
- * @SuppressWarnings(PHPMD.ExcessiveClassComplexity)
+ * @SuppressWarnings("PHPMD.ExcessiveClassComplexity")
  */
 class AiCommerceConfig extends AbstractBundleConfig
 {
