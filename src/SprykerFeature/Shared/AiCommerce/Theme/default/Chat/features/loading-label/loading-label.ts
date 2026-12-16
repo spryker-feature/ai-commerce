@@ -37,11 +37,11 @@ export class ChatLoadingLabel extends HTMLElement implements ChatFeature {
             );
         }
 
-        if (!runningToolText.includes(TOOL_NAME_PLACEHOLDER)) {
+        if (runningToolText.trim() === '') {
             throw new Error(
-                `<${LOADING_LABEL_TAG_NAME}> has no "${RUNNING_TOOL_TEXT_ATTRIBUTE}" text with ` +
-                    `${TOOL_NAME_PLACEHOLDER} (reported by ${SOURCE_FILE}). Render the element through the ` +
-                    `featureLoadingLabel block, or keep the attribute with the translated text in its override.`,
+                `<${LOADING_LABEL_TAG_NAME}> has no "${RUNNING_TOOL_TEXT_ATTRIBUTE}" text (reported by ` +
+                    `${SOURCE_FILE}). Render the element through the featureLoadingLabel block, or keep the ` +
+                    `attribute with the translated text in its override.`,
             );
         }
 
@@ -85,10 +85,7 @@ export class ChatLoadingLabel extends HTMLElement implements ChatFeature {
 
         const label = loading.querySelector<HTMLElement>(`[data-ref="${LABEL_REFERENCE}"]`);
         const status = loading.querySelector<HTMLElement>(`[data-ref="${STATUS_REFERENCE}"]`);
-        const text =
-            toolLabel === null || toolLabel === ''
-                ? ''
-                : this.runningToolText.replace(TOOL_NAME_PLACEHOLDER, () => toolLabel);
+        const text = toolLabel === null || toolLabel === '' ? '' : this.nameRunningTool(toolLabel);
 
         if (label !== null) {
             label.textContent = text;
@@ -102,5 +99,13 @@ export class ChatLoadingLabel extends HTMLElement implements ChatFeature {
 
             status.textContent = text === '' ? (this.defaultStatuses.get(loading) ?? '') : text;
         }
+    }
+
+    private nameRunningTool(toolLabel: string): string {
+        if (!this.runningToolText.includes(TOOL_NAME_PLACEHOLDER)) {
+            return toolLabel;
+        }
+
+        return this.runningToolText.replace(TOOL_NAME_PLACEHOLDER, () => toolLabel);
     }
 }

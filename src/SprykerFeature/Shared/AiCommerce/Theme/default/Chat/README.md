@@ -102,8 +102,12 @@ Texts with placeholders sit in `data-*` attributes of a block root and use `%nam
 These are checked at start-up: tool-products `productSeeAll` (`data-text`) and `productRefinements` (`data-select-text`,
 `data-remove-text`); tool-compare `compareTray` (`data-selected-one`, `data-selected-many`, `data-remove-label`,
 `data-message`, `data-product-format`, `data-product-separator`), `comparisonCard` and `comparisonView`
-(`data-count-text`), `comparisonTable` (all eight texts); form-context `formContext` (`data-label`, `data-attach-label`).
+(`data-count-text`), `comparisonTable` (all eight texts); form-context `formContext` (`data-label`, `data-attach-label`);
+loading-label `running-tool-text` on its own element.
 Consequence: an override must keep those attributes, or the feature fails at start-up or shows the raw template.
+A text is checked for being there, not for carrying its placeholder: a glossary key the storefront storage does not
+hold translates to itself, and a shop that shows raw keys everywhere else must not lose the chat over one of them.
+loading-label then names the running tool on its own.
 
 ## Zones
 
