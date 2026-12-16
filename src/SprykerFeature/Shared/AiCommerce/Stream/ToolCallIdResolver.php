@@ -35,7 +35,7 @@ class ToolCallIdResolver implements ToolCallIdResolverInterface
 
     protected function isProviderToolCallIdUsable(string $toolName, ?string $providerToolCallId): bool
     {
-        // NeuronAI's Gemini provider sends the function name as the tool-call id; other providers send unique ids.
+        // A tool name is not a unique id: two calls of the same tool would share it.
         return $providerToolCallId !== null && $providerToolCallId !== '' && $providerToolCallId !== $toolName;
     }
 
