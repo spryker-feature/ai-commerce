@@ -30,6 +30,7 @@ suites:
                 - \SprykerTest\Zed\Oms\Helper\OmsHelper
                 - \SprykerTest\Shared\Discount\Helper\DiscountDataHelper
                 - \SprykerTest\Shared\User\Helper\UserDataHelper
+                - \SprykerTest\Zed\AiFoundation\Helper\AiFoundationHelper
                 - \SprykerFeatureTest\Zed\AiCommerce\Helper\AiCommerceHelper
     Communication:
         path: Communication

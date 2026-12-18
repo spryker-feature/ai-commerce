@@ -78,6 +78,8 @@ class GeneralAgentPlugin extends AbstractPlugin implements BackofficeAssistantAg
             ->setAiConfigurationName($this->getConfig()->getGeneralAgentAiConfigurationName())
             ->setConversationReference($backofficeAssistantPromptRequest->getConversationReference())
             ->setStructuredMessage(new GeneralAgentResponseTransfer())
+            ->addOptionalStructuredPropertyName(GeneralAgentResponseTransfer::REASONING_MESSAGE)
+            ->setMaxRetries($this->getConfig()->getPromptMaxRetries())
             ->addToolSetName(static::TOOL_SET_NAVIGATION)
             ->setPromptMessage(
                 (new PromptMessageTransfer())

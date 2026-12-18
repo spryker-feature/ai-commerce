@@ -78,6 +78,8 @@ class FormFillAgentPlugin extends AbstractPlugin implements BackofficeAssistantA
             ->setAiConfigurationName($this->getConfig()->getFormFillAgentAiConfigurationName())
             ->setConversationReference($backofficeAssistantPromptRequest->getConversationReference())
             ->setStructuredMessage(new FormFillAgentResponseTransfer())
+            ->addOptionalStructuredPropertyName(FormFillAgentResponseTransfer::REASONING_MESSAGE)
+            ->setMaxRetries($this->getConfig()->getPromptMaxRetries())
             ->addToolSetName(static::TOOL_SET_FORM_FILL)
             ->setPromptMessage(
                 (new PromptMessageTransfer())

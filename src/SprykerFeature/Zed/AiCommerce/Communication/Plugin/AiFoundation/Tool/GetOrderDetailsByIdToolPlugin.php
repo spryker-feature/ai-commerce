@@ -10,15 +10,15 @@ declare(strict_types=1);
 namespace SprykerFeature\Zed\AiCommerce\Communication\Plugin\AiFoundation\Tool;
 
 use Spryker\Shared\Log\LoggerTrait;
+use Spryker\Zed\AiFoundation\Dependency\Tools\ReadOnlyToolPluginInterface;
 use Spryker\Zed\AiFoundation\Dependency\Tools\ToolParameter;
-use Spryker\Zed\AiFoundation\Dependency\Tools\ToolPluginInterface;
 use Spryker\Zed\Kernel\Communication\AbstractPlugin;
 use Throwable;
 
 /**
  * @method \SprykerFeature\Zed\AiCommerce\Business\AiCommerceBusinessFactory getBusinessFactory()
  */
-class GetOrderDetailsByIdToolPlugin extends AbstractPlugin implements ToolPluginInterface
+class GetOrderDetailsByIdToolPlugin extends AbstractPlugin implements ReadOnlyToolPluginInterface
 {
     use LoggerTrait;
 

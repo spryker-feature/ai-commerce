@@ -74,6 +74,7 @@ class SmartCmsContentGenerator implements SmartCmsContentGeneratorInterface
         $promptRequestTransfer = (new PromptRequestTransfer())
             ->setPromptMessage($promptMessageTransfer)
             ->setStructuredMessage(new SmartCmsContentStructuredTransfer())
+            ->addOptionalStructuredPropertyName(SmartCmsContentStructuredTransfer::PLACEHOLDERS)
             ->setMaxRetries($this->aiCommerceConfig->getPromptMaxRetries())
             ->setToolSetNames($this->aiCommerceConfig->getSmartCmsToolSetNames());
 

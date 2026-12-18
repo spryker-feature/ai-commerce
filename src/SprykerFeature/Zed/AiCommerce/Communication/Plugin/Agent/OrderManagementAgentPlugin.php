@@ -83,6 +83,8 @@ class OrderManagementAgentPlugin extends AbstractPlugin implements BackofficeAss
             ->setAiConfigurationName($this->getConfig()->getOrderManagementAgentAiConfigurationName())
             ->setConversationReference($backofficeAssistantPromptRequest->getConversationReference())
             ->setStructuredMessage(new OrderManagementAgentResponseTransfer())
+            ->addOptionalStructuredPropertyName(OrderManagementAgentResponseTransfer::REASONING_MESSAGE)
+            ->setMaxRetries($this->getConfig()->getPromptMaxRetries())
             ->addToolSetName(static::TOOL_SET_ORDER_MANAGEMENT)
             ->addToolSetName(static::TOOL_SET_ORDER_DETAILS)
             ->setPromptMessage(

@@ -9,13 +9,13 @@ declare(strict_types=1);
 
 namespace SprykerFeature\Zed\AiCommerce\Communication\Plugin\AiFoundation\Tool;
 
-use Spryker\Zed\AiFoundation\Dependency\Tools\ToolPluginInterface;
+use Spryker\Zed\AiFoundation\Dependency\Tools\ReadOnlyToolPluginInterface;
 use Spryker\Zed\Kernel\Communication\AbstractPlugin;
 
 /**
  * @method \SprykerFeature\Zed\AiCommerce\AiCommerceConfig getConfig()
  */
-class GetNavigationToolPlugin extends AbstractPlugin implements ToolPluginInterface
+class GetNavigationToolPlugin extends AbstractPlugin implements ReadOnlyToolPluginInterface
 {
     /**
      * {@inheritDoc}

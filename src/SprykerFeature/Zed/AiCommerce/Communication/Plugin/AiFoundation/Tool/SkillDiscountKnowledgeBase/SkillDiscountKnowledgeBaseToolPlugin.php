@@ -9,10 +9,10 @@ declare(strict_types=1);
 
 namespace SprykerFeature\Zed\AiCommerce\Communication\Plugin\AiFoundation\Tool\SkillDiscountKnowledgeBase;
 
-use Spryker\Zed\AiFoundation\Dependency\Tools\ToolPluginInterface;
+use Spryker\Zed\AiFoundation\Dependency\Tools\ReadOnlyToolPluginInterface;
 use Spryker\Zed\Kernel\Communication\AbstractPlugin;
 
-class SkillDiscountKnowledgeBaseToolPlugin extends AbstractPlugin implements ToolPluginInterface
+class SkillDiscountKnowledgeBaseToolPlugin extends AbstractPlugin implements ReadOnlyToolPluginInterface
 {
     protected const string KNOWLEDGE_FILE_PATH = __DIR__ . '/discount_knowledge.md';
 

@@ -35,6 +35,8 @@ interface AiCommerceFacadeInterface
      * - Builds a prompt from the configurable CMS system prompt, the editor instruction, the current content of all placeholders across all locales, and the read-only page/block entity context.
      * - Resolves the AI provider/model via the configured Smart CMS AI configuration name.
      * - Requests a structured response and maps it to SmartCmsContentResponseTransfer.placeholders per locale plus a short explanation.
+     * - Accepts an empty list of placeholders when the AI returns an explanation.
+     * - Fails when the AI returns no placeholder and no explanation.
      * - Sets SmartCmsContentResponseTransfer.isSuccessful to false and fills errors when the AI call fails.
      * - Does not persist anything; the generated content is returned for the editor to review and save.
      *

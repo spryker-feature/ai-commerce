@@ -78,6 +78,8 @@ class DiscountManagementAgentPlugin extends AbstractPlugin implements Backoffice
             ->setAiConfigurationName($this->getConfig()->getDiscountManagementAgentAiConfigurationName())
             ->setConversationReference($backofficeAssistantPromptRequest->getConversationReference())
             ->setStructuredMessage(new DiscountManagementAgentResponseTransfer())
+            ->addOptionalStructuredPropertyName(DiscountManagementAgentResponseTransfer::REASONING_MESSAGE)
+            ->setMaxRetries($this->getConfig()->getPromptMaxRetries())
             ->addToolSetName(static::TOOL_SET_DISCOUNT_MANAGEMENT)
             ->setPromptMessage(
                 (new PromptMessageTransfer())

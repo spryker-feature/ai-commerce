@@ -13,8 +13,8 @@ use Generated\Shared\Transfer\PaginationTransfer;
 use Generated\Shared\Transfer\SmartCmsContentItemConditionsTransfer;
 use Generated\Shared\Transfer\SmartCmsContentItemCriteriaTransfer;
 use Spryker\Shared\Log\LoggerTrait;
+use Spryker\Zed\AiFoundation\Dependency\Tools\ReadOnlyToolPluginInterface;
 use Spryker\Zed\AiFoundation\Dependency\Tools\ToolParameter;
-use Spryker\Zed\AiFoundation\Dependency\Tools\ToolPluginInterface;
 use Spryker\Zed\Kernel\Communication\AbstractPlugin;
 use Throwable;
 
@@ -22,7 +22,7 @@ use Throwable;
  * @method \SprykerFeature\Zed\AiCommerce\Business\AiCommerceFacadeInterface getFacade()
  * @method \SprykerFeature\Zed\AiCommerce\AiCommerceConfig getConfig()
  */
-class GetContentItemsToolPlugin extends AbstractPlugin implements ToolPluginInterface
+class GetContentItemsToolPlugin extends AbstractPlugin implements ReadOnlyToolPluginInterface
 {
     use LoggerTrait;
 
